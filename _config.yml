@@ -10,6 +10,7 @@ github: vgs1004
 permalink: /blog/:year/:month/:title/
 markdown: kramdown
 timezone: Europe/Berlin
+future: true   # show posts dated later today or tomorrow without waiting for another push
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

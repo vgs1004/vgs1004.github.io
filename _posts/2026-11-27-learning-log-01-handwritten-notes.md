@@ -2,8 +2,8 @@
 layout: post
 title: "Two ways to make handwritten-style notes with AI, and why I switched"
 series: "Learning Log #1"
-summary: "Everyone shares those beautiful handwritten study notes. Here is how I first made them with one long prompt, and the method I use now: about 30% fewer tokens, and free layout edits."
-date: 2026-11-07 00:00:00 +0100
+summary: "Everyone shares those beautiful handwritten study notes. Here is how I first made them with one long prompt, and the method I use now: about 20 to 30% fewer tokens, and free layout edits."
+date: 2026-11-27 18:00:00 +0100
 resources:
   - name: "Handwritten Notes Maker on GitHub"
     url: "https://github.com/vgs1004/MyProjects/tree/main/Handwritten%20Notes%20Maker%20%28Python%29"
@@ -63,7 +63,7 @@ It works well for a single guide. The catch is that Claude also has to build the
     <div class="flow-row">
       <div class="node">One long prompt<small>same for every topic</small></div>
       <div class="arrow"></div>
-      <div class="node hot">Claude researches, writes and designs<small>reference websites, as many pages as possible</small></div>
+      <div class="node hot">Claude researches, writes and designs<small>reference websites, as many pages as needed</small></div>
       <div class="arrow"></div>
       <div class="node hot">Claude creates the PDF<small>all inside Claude</small></div>
     </div>
