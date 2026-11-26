@@ -6,7 +6,7 @@ summary: "Everyone shares those beautiful handwritten study notes. Here is how I
 date: 2026-11-27 18:00:00 +0100
 resources:
   - name: "Handwritten Notes Maker on GitHub"
-    url: "https://github.com/vgs1004/MyProjects/tree/main/Handwritten%20Notes%20Maker%20%28Python%29"
+    url: "https://github.com/vgs1004/MyProjects/tree/main/Learning%20Logs/01%20Handwritten%20Notes%20Maker%20%28Python%29"
     note: "Method 1 prompt and SQL notes, Method 2 notebook, installation guide and n8n notes"
 image: /files/log-01-cover.jpg
 ---
@@ -112,7 +112,7 @@ So Method 2 uses **about 20 to 30% fewer tokens per guide**, and Claude writes *
   </figure>
 </div>
 
-Both full PDFs are in the <a href="https://github.com/vgs1004/MyProjects/tree/main/Handwritten%20Notes%20Maker%20%28Python%29">project folder on GitHub</a>.
+Both full PDFs are in the <a href="https://github.com/vgs1004/MyProjects/tree/main/Learning%20Logs/01%20Handwritten%20Notes%20Maker%20%28Python%29">project folder on GitHub</a>.
 
 ## What I learned
 
